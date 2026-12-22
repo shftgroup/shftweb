@@ -5,6 +5,9 @@
   "main": ".eleventy.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
+    "build:eleventy": "npx @11ty/eleventy",
+    "build:sass": "npx sass scss/main.scss:css/styles.css",
+    "build": "npm run build:sass && npm run build:eleventy",
     "watch:eleventy": "npx @11ty/eleventy --serve",
     "watch:sass": "npx sass scss/main.scss:css/styles.css --watch",
     "start": "npm run watch:eleventy & npm run watch:sass"
